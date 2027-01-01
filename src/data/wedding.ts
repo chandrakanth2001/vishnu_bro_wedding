@@ -88,6 +88,13 @@ export const weddingData: WeddingConfig = {
       caption: 'Where our story quietly began.',
     },
     {
+      id: 'img-7970',
+      category: 'heritage',
+      url: '/assets/IMG_7970.jpeg',
+      aspectRatio: 'portrait',
+      caption: 'A simple temple visit, just the two of us.',
+    },
+    {
       id: 'img-3890',
       category: 'tradition',
       url: '/assets/vishnu/pic-2.jpg',
@@ -115,13 +122,7 @@ export const weddingData: WeddingConfig = {
       aspectRatio: 'portrait',
       caption: 'Somewhere along the way, we grew closer.',
     },
-    // {
-    //   id: 'img-7604',
-    //   category: 'heritage',
-    //   url: '/assets/webps/IMG_7604.webp',
-    //   aspectRatio: 'landscape',
-    //   caption: 'A simple temple visit, just the two of us.',
-    // },
+    
     // {
     //   id: 'img-7845',
     //   category: 'couple',
