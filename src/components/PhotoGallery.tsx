@@ -11,7 +11,7 @@ export const PhotoGallery: React.FC = () => {
   const scrollRef = useRef<HTMLDivElement | null>(null);
 
   // Exactly 5 unique pictures without duplicates
-  const images = weddingData.gallery.slice(0, 5);
+  const images = weddingData.gallery.slice(0, 6);
 
   // Smooth auto-scroll loop for the 5 pictures
   useEffect(() => {
